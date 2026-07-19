@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kali Singh — AI/ML & Full-Stack Engineer</title>
+<meta name="description" content="Kali Singh — AI/ML and Full-Stack Engineer building production-grade systems: computer vision, multi-agent LLM orchestration, and full-stack platforms." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+  // Set theme before first paint to avoid a flash of the wrong theme
+  (function () {
+    try {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Minimalist AI doodle background -->
+<div class="doodles" id="doodles" aria-hidden="true">
+
+  <!-- Neural network -->
+  <div class="doodle doodle--nn">
+    <svg viewBox="0 0 150 120" fill="none" stroke="currentColor" stroke-width="1.4">
+      <g opacity="0.75">
+        <line x1="20" y1="25" x2="72" y2="20"/><line x1="20" y1="25" x2="72" y2="60"/><line x1="20" y1="25" x2="72" y2="100"/>
+        <line x1="20" y1="60" x2="72" y2="20"/><line x1="20" y1="60" x2="72" y2="60"/><line x1="20" y1="60" x2="72" y2="100"/>
+        <line x1="20" y1="95" x2="72" y2="20"/><line x1="20" y1="95" x2="72" y2="60"/><line x1="20" y1="95" x2="72" y2="100"/>
+        <line x1="72" y1="20" x2="128" y2="42"/><line x1="72" y1="20" x2="128" y2="80"/>
+        <line x1="72" y1="60" x2="128" y2="42"/><line x1="72" y1="60" x2="128" y2="80"/>
+        <line x1="72" y1="100" x2="128" y2="42"/><line x1="72" y1="100" x2="128" y2="80"/>
+      </g>
+      <g fill="currentColor" stroke="none">
+        <circle cx="20" cy="25" r="5"/><circle cx="20" cy="60" r="5"/><circle cx="20" cy="95" r="5"/>
+        <circle cx="72" cy="20" r="5"/><circle cx="72" cy="60" r="5"/><circle cx="72" cy="100" r="5"/>
+        <circle cx="128" cy="42" r="5"/><circle cx="128" cy="80" r="5"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Robot -->
+  <div class="doodle doodle--robot">
+    <svg viewBox="0 0 90 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="45" y1="22" x2="45" y2="10"/><circle cx="45" cy="7" r="4" fill="currentColor" stroke="none"/>
+      <rect x="20" y="22" width="50" height="42" rx="10"/>
+      <circle cx="36" cy="42" r="4.5" fill="currentColor" stroke="none"/><circle cx="54" cy="42" r="4.5" fill="currentColor" stroke="none"/>
+      <line x1="37" y1="54" x2="53" y2="54"/>
+      <rect x="26" y="70" width="38" height="34" rx="6"/>
+      <line x1="45" y1="76" x2="45" y2="98"/>
+      <line x1="20" y1="80" x2="10" y2="92"/><line x1="70" y1="80" x2="80" y2="92"/>
+      <line x1="34" y1="104" x2="34" y2="114"/><line x1="56" y1="104" x2="56" y2="114"/>
+    </svg>
+  </div>
+
+  <!-- Chip -->
+  <div class="doodle doodle--chip">
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <rect x="28" y="28" width="44" height="44" rx="6"/>
+      <rect x="42" y="42" width="16" height="16" rx="3"/>
+      <g>
+        <line x1="40" y1="28" x2="40" y2="16"/><line x1="50" y1="28" x2="50" y2="16"/><line x1="60" y1="28" x2="60" y2="16"/>
+        <line x1="40" y1="72" x2="40" y2="84"/><line x1="50" y1="72" x2="50" y2="84"/><line x1="60" y1="72" x2="60" y2="84"/>
+        <line x1="28" y1="40" x2="16" y2="40"/><line x1="28" y1="50" x2="16" y2="50"/><line x1="28" y1="60" x2="16" y2="60"/>
+        <line x1="72" y1="40" x2="84" y2="40"/><line x1="72" y1="50" x2="84" y2="50"/><line x1="72" y1="60" x2="84" y2="60"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Node constellation -->
+  <div class="doodle doodle--nodes">
+    <svg viewBox="0 0 130 110" fill="none" stroke="currentColor" stroke-width="1.3">
+      <g opacity="0.7">
+        <line x1="18" y1="30" x2="60" y2="18"/><line x1="60" y1="18" x2="110" y2="40"/>
+        <line x1="18" y1="30" x2="40" y2="75"/><line x1="40" y1="75" x2="60" y2="18"/>
+        <line x1="40" y1="75" x2="90" y2="92"/><line x1="90" y1="92" x2="110" y2="40"/>
+        <line x1="60" y1="18" x2="90" y2="92"/>
+      </g>
+      <g fill="currentColor" stroke="none">
+        <circle cx="18" cy="30" r="4.5"/><circle cx="60" cy="18" r="4.5"/><circle cx="110" cy="40" r="4.5"/>
+        <circle cx="40" cy="75" r="4.5"/><circle cx="90" cy="92" r="4.5"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Code brackets -->
+  <div class="doodle doodle--code">
+    <svg viewBox="0 0 90 70" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="26,18 10,35 26,52"/>
+      <polyline points="64,18 80,35 64,52"/>
+      <line x1="50" y1="14" x2="40" y2="56"/>
+    </svg>
+  </div>
+
+  <!-- Atom / orbit -->
+  <div class="doodle doodle--atom">
+    <svg viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.6">
+      <circle cx="55" cy="55" r="6" fill="currentColor" stroke="none"/>
+      <ellipse cx="55" cy="55" rx="45" ry="18"/>
+      <ellipse cx="55" cy="55" rx="45" ry="18" transform="rotate(60 55 55)"/>
+      <ellipse cx="55" cy="55" rx="45" ry="18" transform="rotate(120 55 55)"/>
+    </svg>
+  </div>
+
+  <!-- Signal wave -->
+  <div class="doodle doodle--wave">
+    <svg viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M2 20 Q 12 2, 22 20 T 42 20 T 62 20 T 82 20 T 102 20 T 118 20"/>
+    </svg>
+  </div>
+
+  <!-- Plus / sparkle cluster -->
+  <div class="doodle doodle--plus">
+    <svg viewBox="0 0 70 70" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <line x1="16" y1="8" x2="16" y2="24"/><line x1="8" y1="16" x2="24" y2="16"/>
+      <line x1="50" y1="34" x2="50" y2="54"/><line x1="40" y1="44" x2="60" y2="44"/>
+      <circle cx="52" cy="14" r="3" fill="currentColor" stroke="none"/>
+      <circle cx="18" cy="52" r="3" fill="currentColor" stroke="none"/>
+    </svg>
+  </div>
+
+</div>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo">KS<span class="dot">.</span></a>
+  <nav class="nav__links" id="navLinks">
+    <a href="#about" class="nav__link">About</a>
+    <a href="#experience" class="nav__link">Experience</a>
+    <a href="#projects" class="nav__link">Projects</a>
+    <a href="#skills" class="nav__link">Skills</a>
+    <a href="#certifications" class="nav__link">Certifications</a>
+    <a href="#contact" class="nav__link">Contact</a>
+  </nav>
+  <div class="nav__actions">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+      <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="theme-toggle__sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    </button>
+    <a href="assets/Kali_Singh_Resume.docx" download class="btn btn--ghost nav__resume">Resume ↓</a>
+    <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__inner reveal">
+      <p class="hero__eyebrow">AI/ML &amp; Full-Stack Engineer · Bareilly, India</p>
+      <h1 class="hero__title">
+        Hi, I'm <span class="grad-text">Kali Singh</span>.<br/>
+        I build systems that <span class="hl">ship</span>, not just demos.
+      </h1>
+      <p class="hero__subtitle">
+        Production-grade AI/ML and full-stack engineering — computer vision, multi-agent LLM
+        orchestration, and real-time platforms used at real scale. AWS Certified. Ranked
+        <strong>Top 300 of 80,000+</strong> teams in the Amazon ML Challenge.
+      </p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View Projects</a>
+        <a href="#contact" class="btn btn--outline">Get in Touch</a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num" data-count="16000" data-suffix="+">0</span>
+          <span class="stat__label">Complaints processed<br/>(CivicPulse AI)</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="99.8" data-decimals="1" data-suffix="%">0</span>
+          <span class="stat__label">Model accuracy<br/>(Plant Disease Detection)</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="300" data-suffix="" data-prefix="Top ">0</span>
+          <span class="stat__label">of 80,000+ teams<br/>(Amazon ML Challenge)</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="2" data-suffix="">0</span>
+          <span class="stat__label">Internships<br/>Robotics · DRDO</span>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section__head reveal">
+      <span class="section__tag">About</span>
+      <h2 class="section__title">A little context</h2>
+    </div>
+    <div class="about__grid reveal">
+      <div class="about__photo">
+        <img src="assets/kali-singh.jpg" alt="Kali Singh" width="680" height="680" />
+      </div>
+      <div class="about__content">
+        <p class="about__text">
+          I'm a Computer Science undergrad at <strong>Vellore Institute of Technology, Amaravathi</strong>
+          (CGPA 9.19/10.0, expected June 2027), currently building AI systems that go past the notebook —
+          production pipelines with real users, real data, and real failure modes. My work spans
+          computer vision and SLAM for robotics, multi-agent LLM orchestration, and full-stack platforms
+          that hold up under actual load. I like projects where the interesting part is what breaks at scale.
+        </p>
+        <div class="about__cards">
+          <div class="info-card">
+            <span class="info-card__icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/><line x1="22" y1="10" x2="22" y2="15"/></svg>
+            </span>
+            <div>
+              <p class="info-card__title">B.Tech, Computer Science Engineering</p>
+              <p class="info-card__sub">Vellore Institute of Technology, Amaravathi — Expected Jun 2027</p>
+              <p class="info-card__sub">CGPA: 9.19 / 10.0</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-card__icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div>
+              <p class="info-card__title">Based in Bareilly, Uttar Pradesh</p>
+              <p class="info-card__sub">Open to remote &amp; relocation for the right role</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="section__head reveal">
+      <span class="section__tag">Experience</span>
+      <h2 class="section__title">Where I've worked</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__content">
+          <div class="timeline__top">
+            <h3>Computer Vision &amp; Localization Intern</h3>
+            <span class="timeline__date">Apr 2026 – Jun 2026</span>
+          </div>
+          <p class="timeline__org">Instock Inc. (Robotics &amp; Autonomy) · Remote, India</p>
+          <ul class="timeline__list">
+            <li>Built a real-time 6-DoF visual localization system (SLAM, EKF, sensor fusion + AprilTag/barcode detection) achieving sub-centimeter accuracy and cutting drift 40%.</li>
+            <li>Accelerated edge inference on Jetson Nano, cutting latency 35% while sustaining 60+ FPS.</li>
+            <li>Built adaptive re-localization strategies, cutting tracking failures 65% in low-feature scenes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__content">
+          <div class="timeline__top">
+            <h3>Machine Learning &amp; Data Science Intern</h3>
+            <span class="timeline__date">May 2025 – Jun 2025</span>
+          </div>
+          <p class="timeline__org">Defence Research and Development Organisation (DRDO) · New Delhi, India</p>
+          <ul class="timeline__list">
+            <li>Built an automated ingestion pipeline processing 1,000+ news articles/week for real-time AI broadcast.</li>
+            <li>Expanded a TTS + lip-sync module powering 25+ automated YouTube broadcasts/hour with zero manual intervention.</li>
+            <li>Cut inference latency 30% across the live news pipeline through deployment optimization.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section__head reveal">
+      <span class="section__tag">Projects</span>
+      <h2 class="section__title">Things I've built</h2>
+      <p class="section__lead">Systems I've shipped end-to-end. Tap any card for the full breakdown.</p>
+    </div>
+
+    <div class="projects__grid">
+
+      <!-- Featured: CivicPulse AI -->
+      <article class="project project--featured reveal" data-project>
+        <div class="project__glow"></div>
+        <div class="project__body">
+          <span class="project__badge">Flagship Project</span>
+          <div class="project__head">
+            <span class="project__icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 12 6 12 9 4 15 20 18 12 22 12"/></svg>
+            </span>
+            <div class="project__headings">
+              <h3 class="project__title">CivicPulse AI</h3>
+              <p class="project__desc">Predictive Urban Governance Platform</p>
+            </div>
+          </div>
+          <p class="project__hook">
+            Ingests civic complaints, deduplicates them across languages and geography, and forecasts
+            ward-level surges before they become crises — scaled to real municipal data volumes.
+          </p>
+          <div class="project__meta">
+            <span class="project__metric"><strong>16,000+</strong> complaints</span>
+            <span class="project__metric"><strong>243</strong> wards</span>
+            <span class="project__metric"><strong>1.00</strong> precision</span>
+          </div>
+          <div class="project__tags">
+            <span>FastAPI</span><span>Next.js</span><span>pgvector</span><span>PostGIS</span><span class="project__tag-more">+5 more</span>
+          </div>
+          <button class="project__cta" type="button" aria-haspopup="dialog">
+            View case study
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+        <template class="project__full" data-title="CivicPulse AI">
+          <span class="modal__badge">Flagship Project</span>
+          <h3 class="modal__title" id="modalTitle">CivicPulse AI</h3>
+          <p class="modal__sub">Predictive Urban Governance Platform · May – Jun 2026</p>
+          <p class="modal__text">
+            A containerized platform that ingests civic complaints, deduplicates them across languages
+            and geography, and forecasts ward-level surges before they become crises — built and scaled
+            to real municipal data volumes.
+          </p>
+          <h4 class="modal__h">What I built</h4>
+          <ul class="modal__list">
+            <li>A multilingual dedup pipeline (pgvector + PostGIS geospatial search) achieving <strong>1.00 precision / 0.69 recall</strong> on a hand-labeled set.</li>
+            <li>A containerized FastAPI + Next.js platform (Redis/arq queue) scaling to <strong>16,000+ complaints across 243 city wards</strong>.</li>
+            <li>SARIMA forecasting and hotspot detection, flagging wards with 2×+ complaint surges for proactive intervention.</li>
+          </ul>
+          <h4 class="modal__h">Stack</h4>
+          <div class="modal__tags">
+            <span>Python</span><span>FastAPI</span><span>Next.js</span><span>PostgreSQL</span><span>PostGIS</span><span>pgvector</span><span>Redis + arq</span><span>Gemini Vision</span><span>Docker</span>
+          </div>
+          <div class="modal__links">
+            <a href="https://github.com/kalisingh2277/CivicPulse-AI" target="_blank" rel="noopener" class="btn btn--primary btn--sm">View Repository →</a>
+          </div>
+        </template>
+      </article>
+
+      <!-- Argus -->
+      <article class="project reveal" data-project>
+        <div class="project__body">
+          <div class="project__head">
+            <span class="project__icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+            </span>
+            <div class="project__headings">
+              <h3 class="project__title">Argus</h3>
+              <p class="project__desc">Autonomous Competitor Intelligence Engine</p>
+            </div>
+          </div>
+          <p class="project__hook">
+            A full-stack competitive-intelligence platform that watches rival sites and flags meaningful
+            changes — running entirely on a $0 infrastructure stack.
+          </p>
+          <div class="project__tags">
+            <span>FastAPI</span><span>React</span><span>TypeScript</span><span>Ollama</span><span class="project__tag-more">+3 more</span>
+          </div>
+          <button class="project__cta" type="button" aria-haspopup="dialog">
+            View details
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+        <template class="project__full" data-title="Argus">
+          <h3 class="modal__title">Argus</h3>
+          <p class="modal__sub">Autonomous Competitor Intelligence Engine · 2026 – Present</p>
+          <p class="modal__text">
+            A full-stack competitive-intelligence platform that continuously monitors competitor websites,
+            detects meaningful changes, scores their business impact with a local LLM, and pushes digests
+            to your CRM — built to run at zero infrastructure cost.
+          </p>
+          <h4 class="modal__h">What I built</h4>
+          <ul class="modal__list">
+            <li>A full-stack platform (FastAPI + React/TypeScript, Postgres + pgvector) on a <strong>$0 infrastructure stack</strong> (GitHub Actions, Hugging Face, Neon).</li>
+            <li>A three-signal change-detection system (embedding drift, structured diffing, new-content detection) — catches deltas like a 20% price change that embeddings alone miss.</li>
+            <li>A local LLM (Llama-3.2-3B via Ollama) for impact scoring (~20s/change), plus a Chrome extension with Notion CRM sync and digest emails.</li>
+          </ul>
+          <h4 class="modal__h">Stack</h4>
+          <div class="modal__tags">
+            <span>Python</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Ollama (Llama 3.2)</span><span>Neon + pgvector</span><span>GitHub Actions</span><span>Docker</span>
+          </div>
+          <div class="modal__links">
+            <a href="https://github.com/kalisingh2277/Argus_competitor_analysis" target="_blank" rel="noopener" class="btn btn--primary btn--sm">View Repository →</a>
+          </div>
+        </template>
+      </article>
+
+      <!-- FinTip -->
+      <article class="project reveal" data-project>
+        <div class="project__body">
+          <div class="project__head">
+            <span class="project__icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg>
+            </span>
+            <div class="project__headings">
+              <h3 class="project__title">FinTip</h3>
+              <p class="project__desc">AI Financial Advisory Platform for Startups</p>
+            </div>
+          </div>
+          <p class="project__hook">
+            A live SaaS product where three AI agents debate your company's financials and reach a
+            consensus recommendation.
+          </p>
+          <div class="project__tags">
+            <span>Next.js</span><span>TypeScript</span><span>Supabase</span><span class="project__tag-more">+2 more</span>
+          </div>
+          <button class="project__cta" type="button" aria-haspopup="dialog">
+            View details
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+        <template class="project__full" data-title="FinTip">
+          <h3 class="modal__title">FinTip</h3>
+          <p class="modal__sub">AI Financial Advisory Platform for Startups · Mar 2026 – Present</p>
+          <p class="modal__text">
+            A live SaaS product that turns raw startup financials into an advisory conversation — a
+            multi-agent AI system that reasons about your numbers the way a founding team's advisors would.
+          </p>
+          <h4 class="modal__h">What I built</h4>
+          <ul class="modal__list">
+            <li>A multi-agent AI advisory system where <strong>Analyst, CFO, and Consultant</strong> agents debate company data to reach a consensus recommendation.</li>
+            <li>A Python code-execution pipeline computing burn rate, runway, and margin trends from uploaded financials.</li>
+            <li>Shipped as a live SaaS product with an interactive dashboard, scenario modeling, and PDF reports.</li>
+          </ul>
+          <h4 class="modal__h">Stack</h4>
+          <div class="modal__tags">
+            <span>Next.js</span><span>TypeScript</span><span>Supabase (PostgreSQL)</span><span>Python</span><span>Multi-Agent Orchestration</span>
+          </div>
+        </template>
+      </article>
+
+      <!-- Research -->
+      <article class="project reveal" data-project>
+        <div class="project__body">
+          <span class="project__badge project__badge--alt">Research</span>
+          <div class="project__head">
+            <span class="project__icon project__icon--alt">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>
+            </span>
+            <div class="project__headings">
+              <h3 class="project__title">Multi-Plant Disease Detection</h3>
+              <p class="project__desc">Scalable Computer-Vision System · Research Paper</p>
+            </div>
+          </div>
+          <p class="project__hook">
+            A transfer-learning model that diagnoses 38 plant-disease categories from a leaf image at
+            99.8% accuracy.
+          </p>
+          <div class="project__tags">
+            <span>TensorFlow</span><span>Keras</span><span>OpenCV</span><span class="project__tag-more">+2 more</span>
+          </div>
+          <button class="project__cta" type="button" aria-haspopup="dialog">
+            View details
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+        <template class="project__full" data-title="Multi-Plant Disease Detection">
+          <span class="modal__badge modal__badge--alt">Research Paper</span>
+          <h3 class="modal__title">Scalable Multi-Plant Disease Detection System</h3>
+          <p class="modal__sub">Computer Vision · Oct 2025 – Jan 2026</p>
+          <p class="modal__text">
+            A research project on scaling plant-disease diagnosis to dozens of categories with a single
+            lightweight model suitable for real-time field use.
+          </p>
+          <h4 class="modal__h">What I built</h4>
+          <ul class="modal__list">
+            <li>Trained <strong>EfficientNetV2-B0</strong> on 87,000+ images via transfer learning, achieving <strong>99.8% accuracy</strong> across 38 disease categories.</li>
+            <li>Applied data augmentation to expand the dataset 40%, improving generalization and robustness.</li>
+            <li>Built a real-time diagnosis system cutting analysis time 80% for faster field intervention.</li>
+          </ul>
+          <h4 class="modal__h">Stack</h4>
+          <div class="modal__tags">
+            <span>Python</span><span>TensorFlow</span><span>Keras</span><span>OpenCV</span><span>EfficientNetV2</span><span>Transfer Learning</span>
+          </div>
+        </template>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="section__head reveal">
+      <span class="section__tag">Skills</span>
+      <h2 class="section__title">What I work with</h2>
+    </div>
+
+    <div class="skills__grid reveal">
+
+      <div class="skill-card skill-card--wide">
+        <div class="skill-card__head">
+          <span class="skill-card__icon">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="1.6"/><circle cx="5" cy="14" r="1.6"/><circle cx="19" cy="14" r="1.6"/><circle cx="12" cy="19" r="1.6"/><line x1="12" y1="6.6" x2="6" y2="12.6"/><line x1="12" y1="6.6" x2="18" y2="12.6"/><line x1="6.4" y1="15" x2="10.6" y2="18.2"/><line x1="17.6" y1="15" x2="13.4" y2="18.2"/></svg>
+          </span>
+          <h4>AI / ML &amp; Data Science</h4>
+        </div>
+        <div class="pills">
+          <span>Deep Learning</span><span>NLP</span><span>Computer Vision</span><span>LLMs</span><span>RAG</span><span>Transformer Models</span><span>Multi-Agent Orchestration</span><span>Transfer Learning</span><span>Predictive Modeling</span><span>Time-Series Forecasting</span><span>Feature Engineering</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card__head">
+          <span class="skill-card__icon">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 8 4 12 8 16"/><polyline points="16 8 20 12 16 16"/><line x1="13.5" y1="6" x2="10.5" y2="18"/></svg>
+          </span>
+          <h4>Languages</h4>
+        </div>
+        <div class="pills">
+          <span>Python</span><span>JavaScript / TypeScript</span><span>SQL</span><span>Java</span><span>C</span><span>C++</span><span>R</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card__head">
+          <span class="skill-card__icon">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+          </span>
+          <h4>Full-Stack &amp; Backend</h4>
+        </div>
+        <div class="pills">
+          <span>FastAPI</span><span>Next.js</span><span>React</span><span>PostgreSQL</span><span>PostGIS</span><span>pgvector</span><span>Supabase</span><span>Redis</span><span>REST APIs</span><span>Docker</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card__head">
+          <span class="skill-card__icon">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.3 7 12 12 20.7 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg>
+          </span>
+          <h4>Frameworks &amp; Libraries</h4>
+        </div>
+        <div class="pills">
+          <span>TensorFlow</span><span>PyTorch</span><span>Keras</span><span>Scikit-learn</span><span>Hugging Face</span><span>LangChain</span><span>OpenCV</span><span>Pandas</span><span>NumPy</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card__head">
+          <span class="skill-card__icon">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </span>
+          <h4>Cloud, Tools &amp; Databases</h4>
+        </div>
+        <div class="pills">
+          <span>AWS</span><span>Git</span><span>GitHub Actions</span><span>ChromaDB</span><span>Vector Databases</span><span>Jupyter Notebook</span><span>VS Code</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="section">
+    <div class="section__head reveal">
+      <span class="section__tag">Achievements</span>
+      <h2 class="section__title">Highlights &amp; recognition</h2>
+    </div>
+
+    <div class="achievements reveal">
+      <div class="achievement">
+        <span class="achievement__icon">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 5H4.5a2 2 0 0 0 0 4H6"/><path d="M17 5h2.5a2 2 0 0 1 0 4H18"/></svg>
+        </span>
+        <p>Ranked <strong>Top 300 of 80,000+ teams</strong> in the Amazon ML Challenge, a nationwide ML modeling competition.</p>
+      </div>
+      <div class="achievement">
+        <span class="achievement__icon">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/><polyline points="9 13 11 15 15 11"/></svg>
+        </span>
+        <p><strong>AWS Certified</strong> — Cloud Foundations &amp; Cloud Architecting (AWS Academy).</p>
+      </div>
+      <div class="achievement">
+        <span class="achievement__icon">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="21" x2="21" y2="21"/><rect x="6" y="12" width="3" height="7"/><rect x="11" y="7" width="3" height="12"/><rect x="16" y="10" width="3" height="9"/></svg>
+        </span>
+        <p>Licensed in <strong>Data Science &amp; Business Analytics</strong> (Blackbucks × VIT-AP) — end-to-end ML pipeline.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section">
+    <div class="section__head reveal">
+      <span class="section__tag">Certifications</span>
+      <h2 class="section__title">Certificates &amp; credentials</h2>
+      <p class="section__lead">Internship letters, a recommendation, and professional certifications — click any to open the original.</p>
+    </div>
+
+    <div class="certs__grid reveal">
+
+      <article class="cert" data-href="assets/certificates/cv-internship.pdf">
+        <div class="cert__thumb"><img src="assets/certificates/thumbs/cv-internship.png" alt="Instock computer vision internship completion letter" loading="lazy"></div>
+        <div class="cert__body">
+          <span class="cert__badge cert__badge--alt">Internship</span>
+          <h3 class="cert__title">Computer Vision Internship</h3>
+          <p class="cert__meta">Instock Inc. · Apr – Jun 2026</p>
+          <div class="cert__actions">
+            <a class="cert__view" href="assets/certificates/cv-internship.pdf" target="_blank" rel="noopener">View letter →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cert" data-href="assets/certificates/drdo-internship.pdf">
+        <div class="cert__thumb"><img src="assets/certificates/thumbs/drdo-internship.png" alt="DRDO internship training certificate" loading="lazy"></div>
+        <div class="cert__body">
+          <span class="cert__badge cert__badge--alt">Internship</span>
+          <h3 class="cert__title">ML &amp; Data Science Internship</h3>
+          <p class="cert__meta">DRDO – SSPL · May – Jun 2025</p>
+          <div class="cert__actions">
+            <a class="cert__view" href="assets/certificates/drdo-internship.pdf" target="_blank" rel="noopener">View certificate →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cert" data-href="assets/certificates/drdo-lor.jpeg">
+        <div class="cert__thumb"><img src="assets/certificates/thumbs/drdo-lor.png" alt="DRDO letter of recommendation" loading="lazy"></div>
+        <div class="cert__body">
+          <span class="cert__badge cert__badge--alt">Recommendation</span>
+          <h3 class="cert__title">Letter of Recommendation</h3>
+          <p class="cert__meta">DRDO – SSPL · Scientist-E · Jan 2026</p>
+          <div class="cert__actions">
+            <a class="cert__view" href="assets/certificates/drdo-lor.jpeg" target="_blank" rel="noopener">View letter →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cert" data-href="assets/certificates/aws-cloud-architecture.pdf">
+        <div class="cert__thumb"><img src="assets/certificates/thumbs/aws-cloud-architecture.png" alt="AWS Cloud Architecting certificate" loading="lazy"></div>
+        <div class="cert__body">
+          <span class="cert__badge">Certification</span>
+          <h3 class="cert__title">AWS Academy — Cloud Architecting</h3>
+          <p class="cert__meta">AWS Academy · Oct 2025 · 60 hrs</p>
+          <div class="cert__actions">
+            <a class="cert__view" href="assets/certificates/aws-cloud-architecture.pdf" target="_blank" rel="noopener">View certificate →</a>
+            <a class="cert__verify" href="https://www.credly.com/go/jm6MzRob" target="_blank" rel="noopener">Verify on Credly ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cert" data-href="assets/certificates/aws-cloud-foundations.pdf">
+        <div class="cert__thumb"><img src="assets/certificates/thumbs/aws-cloud-foundations.png" alt="AWS Cloud Foundations certificate" loading="lazy"></div>
+        <div class="cert__body">
+          <span class="cert__badge">Certification</span>
+          <h3 class="cert__title">AWS Academy — Cloud Foundations</h3>
+          <p class="cert__meta">AWS Academy · Sep 2025 · 20 hrs</p>
+          <div class="cert__actions">
+            <a class="cert__view" href="assets/certificates/aws-cloud-foundations.pdf" target="_blank" rel="noopener">View certificate →</a>
+            <a class="cert__verify" href="https://www.credly.com/go/oWLwLp8k" target="_blank" rel="noopener">Verify on Credly ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cert" data-href="assets/certificates/blackbucks-data-science.pdf">
+        <div class="cert__thumb"><img src="assets/certificates/thumbs/blackbucks-data-science.png" alt="Blackbucks Data Science and Business Analytics certificate" loading="lazy"></div>
+        <div class="cert__body">
+          <span class="cert__badge">License</span>
+          <h3 class="cert__title">Data Science &amp; Business Analytics</h3>
+          <p class="cert__meta">Blackbucks × VIT-AP · 2025</p>
+          <div class="cert__actions">
+            <a class="cert__view" href="assets/certificates/blackbucks-data-science.pdf" target="_blank" rel="noopener">View certificate →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cert" data-href="assets/certificates/data-science-course.jpg">
+        <div class="cert__thumb"><img src="assets/certificates/thumbs/data-science-course.png" alt="Job-Ready Data Science Course certificate" loading="lazy"></div>
+        <div class="cert__body">
+          <span class="cert__badge">Course</span>
+          <h3 class="cert__title">Job-Ready Data Science Course</h3>
+          <p class="cert__meta">CodeWithHarry · 2026</p>
+          <div class="cert__actions">
+            <a class="cert__view" href="assets/certificates/data-science-course.jpg" target="_blank" rel="noopener">View certificate →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cert" data-href="assets/certificates/members-certificate.pdf">
+        <div class="cert__thumb"><img src="assets/certificates/thumbs/members-certificate.png" alt="Microsoft Student Chapter certificate of appreciation" loading="lazy"></div>
+        <div class="cert__body">
+          <span class="cert__badge cert__badge--alt">Membership</span>
+          <h3 class="cert__title">Microsoft Student Chapter</h3>
+          <p class="cert__meta">Technical Dept · VIT-AP · 2024–25</p>
+          <div class="cert__actions">
+            <a class="cert__view" href="assets/certificates/members-certificate.pdf" target="_blank" rel="noopener">View certificate →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section--contact">
+    <div class="contact reveal">
+      <span class="section__tag">Contact</span>
+      <h2 class="contact__title">Let's build something<br/><span class="grad-text">worth shipping.</span></h2>
+      <p class="contact__sub">Open to internships, new-grad roles, and interesting collaborations.</p>
+      <a href="mailto:kalisingh2277@gmail.com" class="btn btn--primary btn--lg">kalisingh2277@gmail.com</a>
+
+      <div class="socials">
+        <a href="https://github.com/kalisingh2277" target="_blank" rel="noopener" class="social">GitHub</a>
+        <a href="https://www.linkedin.com/in/kali-singh-25990027a" target="_blank" rel="noopener" class="social">LinkedIn</a>
+        <a href="https://leetcode.com/u/kalisingh2277/" target="_blank" rel="noopener" class="social">LeetCode</a>
+        <a href="https://www.instagram.com/_kalisingh_/" target="_blank" rel="noopener" class="social">Instagram</a>
+        <a href="assets/Kali_Singh_Resume.docx" download class="social">Resume ↓</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Designed &amp; built by Kali Singh · <span id="year"></span></p>
+</footer>
+
+<!-- Project detail modal -->
+<div class="modal" id="projectModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-label="Project details">
+    <button class="modal__close" data-close aria-label="Close details">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+    </button>
+    <div class="modal__body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
