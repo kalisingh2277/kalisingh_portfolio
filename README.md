@@ -39,7 +39,7 @@ assets/               # resume, photo, certificate PDFs + thumbnails
 
 ## Contact
 
-- Email: kalisingh2277@gmail.com
+- Email: kalisinghwork@gmail.com
 - GitHub: https://github.com/kalisingh2277
 - LinkedIn: https://www.linkedin.com/in/kali-singh-25990027a
 - LeetCode: https://leetcode.com/u/kalisingh2277/
